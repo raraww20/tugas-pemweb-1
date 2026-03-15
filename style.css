@@ -1,0 +1,83 @@
+body {
+    background-color: rgb(169, 202, 251);
+}
+
+h1 {
+    text-align: center;
+    color: rgb(69, 88, 181);
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+nav {
+    background: rgb(69, 88, 181);
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    padding: 10px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+}
+
+nav a:hover {
+    color: rgb(169, 202, 251);
+}
+
+nav a:focus-visible {
+    outline: 3px solid rgb(79, 117, 199);
+    color: rgb(169, 202, 251);
+}
+
+.hobi-container {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+table {
+    color: black;
+    border-collapse: collapse;
+    width: 100%;
+}
+
+table, th, td {
+    border: 1px solid black;
+    padding: 8px;
+}
+
+.form-flex {
+    display: flex;
+    gap: 1px;
+}
+
+.form {
+    width: 700px;
+    border: 1px solid black;
+}
+
+.pesan {
+    border: 1px solid black;
+}
+
+textarea {
+    width: 100%;
+    max-width: 100%;
+    box-sizing: border-box;
+}
+
+.tombol-submit {
+    text-align: center;
+    margin-top: 20px;
+}
+
+.tombol-submit input[type="submit"] {
+    font-size: 15px;
+    padding: 10px 25px;
+}

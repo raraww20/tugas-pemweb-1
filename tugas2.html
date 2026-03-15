@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="id">
+
+    <head>
+        <meta charset="UTF-8">
+        <title>Contact</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+
+    <body>
+
+        <header>
+            <h1>My Profile</h1>
+        </header>
+
+        <nav>
+            <a href="tugas1.html">Home</a>
+            <a href="tugas2.html">Contact</a>
+        </nav>
+
+        <main class="container">
+
+            <section>
+                <h2>Form Kontak</h2>
+
+                <form>
+                    <div class="form-flex">
+                                
+                        <fieldset class="form">
+                            <legend><b>Data Pribadi</b></legend>
+                            <label for="nama">Nama Lengkap:</label><br>
+                            <input type="text" id="nama"><br><br>
+
+                            <label for="email">Email:</label><br>
+                            <input type="email" id="email" required><br><br>
+
+                            <label for="no_hp">No Hp:</label><br>
+                            <input type="tel" id="no_hp"><br><br>
+                        </fieldset><br>
+                                
+                        <fieldset class="form">
+                            <legend>Informasi Tambahan</legend>
+
+                            <p>Jenis Kelamin:</p>
+                            <input type="radio" id="pria" name="gender" value="pria">
+                            <label for="pria">Pria</label>
+
+                            <input type="radio" id="wanita" name="gender" value="wanita">
+                            <label for="wanita">Wanita</label><br><br>
+
+                            <label for="alamat">Alamat:</label><br>
+                            <textarea id="alamat" name="alamat" rows="4" cols="50"></textarea>
+                                    
+                        </fieldset><br>
+                                
+                    </div><br>
+
+                    <div>
+                        <fieldset class="pesan">
+                            <legend>Pesan</legend>
+
+                            <textarea id="pesan" name="pesan" rows="4" cols="50"></textarea>
+                                    
+                        </fieldset><br><br>
+                    </div>
+
+                    <div class="tombol-submit">
+                        <input type="submit" value="Kirim">
+                    </div>  
+                </form>
+
+            </section>
+
+        </main>
+
+        <footer>
+            <p> &copy website Indira Ramadhani Sabrina </p>
+        </footer>
+
+    </body>
+</html>
